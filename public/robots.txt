@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://risemind.ai/sitemap.xml
+Sitemap: https://www.risemind.com.br/sitemap.xml
